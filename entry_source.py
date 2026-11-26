@@ -26,6 +26,10 @@ CANDIDATES = [
     # Revision 3
     ("future you: don't agree to 'help move a couch' on sunday. it's 3 flights, no elevator, and somehow you end up holding the heavy end and apologising", 8, 9, 8, 8),
     ("future you: that '5 more minutes' nap at 6pm? you wake up at midnight fully dressed, one shoe off, phone at 2%, convinced it's morning. set the alarm. SET IT", 10, 9, 9, 9),
+    # Revision 4 (coordinator additions)
+    ("future you: buy the plunger BEFORE the party. that's the whole message. future you is still not over what happened with the bucket", 10, 10, 9, 9),
+    ("future you: he does not 'just need time.' screenshot this, laminate it, tape it to the fridge — we have had this exact talk 4 times", 9, 9, 9, 8),
+    ("future you: the 1am self-haircut before the wedding photos — just pay the barber. we have seen the photos. we ARE the photos", 9, 10, 8, 8),
 ]
 
 
